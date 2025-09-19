@@ -1,3 +1,13 @@
+# @discere-os/poppler.wasm
+
+WebAssembly port of Poppler - PDF rendering library with document processing and rendering capabilities.
+
+[![CI/CD](https://github.com/discere-os/discere-nucleus/actions/workflows/poppler-wasm-ci.yml/badge.svg)](https://github.com/discere-os/discere-nucleus/actions)
+[![JSR](https://jsr.io/badges/@discere-os/poppler.wasm)](https://jsr.io/@discere-os/poppler.wasm)
+[![npm version](https://badge.fury.io/js/@discere-os%2Fpoppler.wasm.svg)](https://badge.fury.io/js/@discere-os%2Fpoppler.wasm)
+[![License](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-alpha-orange.svg)](https://github.com/discere-os/discere-nucleus)
+
 Poppler, a PDF rendering library
 ================================
 
@@ -105,3 +115,20 @@ rendering in a closed source product, please contact Glyph & Cog
 (www.glyphandcog.com) for commercial licensing options. Note that
 this only allows you to use xpdf in a closed source product,
 not poppler itself.
+
+## 💖 Support This Work
+
+This WebAssembly port is part of a larger effort to bring professional desktop applications to browsers with native performance.
+
+**👨‍💻 About the Maintainer**: [Isaac Johnston (@superstructor)](https://github.com/superstructor) - Building foundational browser-native computing infrastructure through systematic C/C++ to WebAssembly porting.
+
+**📊 Impact**: 70+ open source WASM libraries enabling professional applications like Blender, GIMP, and scientific computing tools to run natively in browsers.
+
+**🚀 Your Support Enables**:
+- Continued maintenance and updates
+- Performance optimizations
+- New library ports and integrations
+- Documentation and tutorials
+- Cross-browser compatibility testing
+
+**[💖 Sponsor this work](https://github.com/sponsors/superstructor)** to help build the future of browser-native computing.
